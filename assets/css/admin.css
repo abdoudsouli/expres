@@ -1,0 +1,423 @@
+/**
+ * COD Express Checkout - Admin Styles
+ *
+ * Styles for the plugin settings page.
+ *
+ * @package COD_Express_Checkout
+ */
+
+/* ==========================================================================
+   Settings Page Container
+   ========================================================================== */
+
+.cod-express-checkout-settings {
+    max-width: 800px;
+}
+
+.cod-express-checkout-settings h1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cod-express-checkout-settings h1::before {
+    content: "⚡";
+    font-size: 24px;
+}
+
+/* ==========================================================================
+   Settings Sections
+   ========================================================================== */
+
+.cod-express-checkout-settings .form-table {
+    margin-top: 10px;
+}
+
+.cod-express-checkout-settings .form-table th {
+    width: 200px;
+    padding: 20px 10px 20px 0;
+}
+
+.cod-express-checkout-settings .form-table td {
+    padding: 15px 10px;
+}
+
+.cod-express-checkout-settings h2 {
+    padding-top: 20px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+}
+
+/* ==========================================================================
+   Fields Configuration
+   ========================================================================== */
+
+.cod-express-fields-config {
+    max-width: 600px;
+}
+
+.sortable-fields {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.field-item {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    padding: 12px 15px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.field-item:hover {
+    border-color: #0073aa;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.field-item.disabled {
+    background: #f7f7f7;
+    opacity: 0.7;
+}
+
+.field-item.ui-sortable-helper {
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Sortable Placeholder */
+.field-item-placeholder {
+    height: 50px;
+    margin-bottom: 10px;
+    background: #f0f6fc;
+    border: 2px dashed #0073aa;
+    border-radius: 4px;
+}
+
+/* Field Handle */
+.field-handle {
+    cursor: move;
+    color: #999;
+    padding: 5px;
+    margin-left: -5px;
+}
+
+.field-handle:hover {
+    color: #0073aa;
+}
+
+/* Field Enabled Checkbox */
+.field-enabled {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+    min-width: 150px;
+}
+
+.field-enabled input[type="checkbox"] {
+    margin: 0;
+}
+
+.field-name {
+    font-weight: 500;
+    color: #333;
+}
+
+/* Field Options */
+.field-options {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+    padding-left: 20px;
+    border-left: 1px solid #eee;
+    margin-left: auto;
+}
+
+.field-required {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 13px;
+    color: #666;
+}
+
+.field-required input[type="checkbox"] {
+    margin: 0;
+}
+
+.field-label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 13px;
+    color: #666;
+}
+
+.field-label input.small-text {
+    width: 120px;
+}
+
+/* ==========================================================================
+   Color Picker
+   ========================================================================== */
+
+.wp-picker-container {
+    display: inline-block;
+}
+
+.wp-picker-container .wp-color-result.button {
+    margin-right: 6px;
+}
+
+/* ==========================================================================
+   Checkbox Fields
+   ========================================================================== */
+
+.cod-express-checkout-settings input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+/* ==========================================================================
+   Text Fields
+   ========================================================================== */
+
+.cod-express-checkout-settings input.regular-text {
+    width: 100%;
+    max-width: 400px;
+}
+
+.cod-express-checkout-settings textarea.large-text {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* ==========================================================================
+   Description Text
+   ========================================================================== */
+
+.cod-express-checkout-settings .description {
+    font-style: italic;
+    color: #666;
+    margin-top: 5px;
+}
+
+/* ==========================================================================
+   Notice Styles
+   ========================================================================== */
+
+.cod-express-checkout-settings .notice {
+    margin: 15px 0;
+}
+
+/* Warning Notice for COD Not Enabled */
+.cod-express-checkout-settings .notice-warning {
+    border-left-color: #ffb900;
+}
+
+.cod-express-checkout-settings .notice-warning a {
+    text-decoration: none;
+}
+
+.cod-express-checkout-settings .notice-warning a:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================================================
+   Submit Button
+   ========================================================================== */
+
+.cod-express-checkout-settings .submit {
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    margin-top: 20px;
+}
+
+/* ==========================================================================
+   Responsive Adjustments
+   ========================================================================== */
+
+@media screen and (max-width: 782px) {
+    .cod-express-checkout-settings .form-table th {
+        width: auto;
+        padding: 10px 0;
+    }
+
+    .cod-express-checkout-settings .form-table td {
+        padding: 10px 0;
+    }
+
+    .field-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .field-options {
+        padding-left: 0;
+        border-left: none;
+        margin-left: 0;
+        padding-top: 10px;
+        border-top: 1px solid #eee;
+        width: 100%;
+    }
+
+    .field-handle {
+        position: absolute;
+        right: 10px;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    .field-item {
+        position: relative;
+        padding-right: 40px;
+    }
+}
+
+/* ==========================================================================
+   Section Headers
+   ========================================================================== */
+
+.cod-express-checkout-settings h2.title {
+    font-size: 1.3em;
+    padding: 20px 0 10px;
+}
+
+/* Visual separator between sections */
+.cod-express-checkout-settings .form-table + h2 {
+    margin-top: 30px;
+}
+
+/* ==========================================================================
+   Info Box
+   ========================================================================== */
+
+.cod-express-info-box {
+    background: #f0f6fc;
+    border: 1px solid #c3c4c7;
+    border-left: 4px solid #0073aa;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 0 4px 4px 0;
+}
+
+.cod-express-info-box h4 {
+    margin: 0 0 10px 0;
+    color: #1d2327;
+}
+
+.cod-express-info-box p {
+    margin: 0;
+    color: #50575e;
+}
+
+.cod-express-info-box ul {
+    margin: 10px 0 0 20px;
+}
+
+.cod-express-info-box li {
+    margin-bottom: 5px;
+}
+
+/* ==========================================================================
+   Preview Box (Future Feature)
+   ========================================================================== */
+
+.cod-express-preview {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.cod-express-preview h4 {
+    margin: 0 0 15px 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+    color: #333;
+}
+
+.cod-express-button-preview {
+    display: inline-block;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff;
+    background: #0073aa;
+    border: none;
+    border-radius: 4px;
+    cursor: default;
+}
+
+/* ==========================================================================
+   Dashicons in Settings
+   ========================================================================== */
+
+.cod-express-checkout-settings .dashicons {
+    vertical-align: middle;
+}
+
+.cod-express-checkout-settings .dashicons-menu {
+    font-size: 18px;
+    width: 18px;
+    height: 18px;
+}
+
+/* ==========================================================================
+   Tooltip Styles (Future Feature)
+   ========================================================================== */
+
+.cod-express-tooltip {
+    position: relative;
+    display: inline-block;
+    cursor: help;
+}
+
+.cod-express-tooltip .dashicons {
+    color: #999;
+    font-size: 16px;
+}
+
+.cod-express-tooltip:hover .dashicons {
+    color: #0073aa;
+}
+
+.cod-express-tooltip-text {
+    visibility: hidden;
+    position: absolute;
+    z-index: 100;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 200px;
+    padding: 10px;
+    background: #333;
+    color: #fff;
+    font-size: 12px;
+    border-radius: 4px;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.cod-express-tooltip:hover .cod-express-tooltip-text {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* ==========================================================================
+   Animation for Sortable
+   ========================================================================== */
+
+.sortable-fields .field-item {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sortable-fields .field-item.ui-sortable-helper {
+    transform: scale(1.02);
+}

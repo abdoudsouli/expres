@@ -1,0 +1,317 @@
+# Copyright (C) 2025 oughoudane
+# This file is distributed under the same license as the COD Express Checkout plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: COD Express Checkout 1.0.0\n"
+"Report-Msgid-Bugs-To: https://vizify.ca\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-12-09T20:31:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: Cline\n"
+"X-Domain: cod-express-checkout\n"
+
+#: cod-express-checkout.php:73
+msgid "COD Express Checkout requires WordPress %s or higher."
+msgstr ""
+
+#: cod-express-checkout.php:80
+msgid "COD Express Checkout requires WooCommerce to be installed and activated."
+msgstr ""
+
+#: cod-express-checkout.php:85
+msgid "COD Express Checkout requires WooCommerce %s or higher."
+msgstr ""
+
+#: cod-express-checkout.php:94
+msgid "COD Express Checkout requires PHP %s or higher."
+msgstr ""
+
+#: cod-express-checkout.php:157
+msgid "Plugin Activation Error"
+msgstr ""
+
+#: cod-express-checkout.php:165
+msgid "Order Now - Pay on Delivery"
+msgstr ""
+
+#: cod-express-checkout.php:166
+msgid "Express COD Checkout"
+msgstr ""
+
+#: cod-express-checkout.php:171
+msgid "Full Name"
+msgstr ""
+
+#: cod-express-checkout.php:177
+msgid "Phone Number"
+msgstr ""
+
+#: cod-express-checkout.php:183
+msgid "Email Address"
+msgstr ""
+
+#: cod-express-checkout.php:189
+msgid "Address"
+msgstr ""
+
+#: cod-express-checkout.php:195
+msgid "City"
+msgstr ""
+
+#: cod-express-checkout.php:201
+msgid "State / Province"
+msgstr ""
+
+#: cod-express-checkout.php:207
+msgid "Postcode / ZIP"
+msgstr ""
+
+#: cod-express-checkout.php:213
+msgid "Order Notes"
+msgstr ""
+
+#: cod-express-checkout.php:260
+msgid "Settings"
+msgstr ""
+
+#: includes/class-cod-express-admin.php:50
+#: includes/class-cod-express-admin.php:51
+msgid "COD Express Checkout"
+msgstr ""
+
+#: includes/class-cod-express-admin.php:51
+msgid "COD Express"
+msgstr ""
+
+#: includes/class-cod-express-admin.php:63
+msgid "General Settings"
+msgstr ""
+
+#: includes/class-cod-express-admin.php:71
+msgid "Enable Plugin"
+msgstr ""
+
+#: includes/class-cod-express-admin.php:76
+msgid "Enable the express checkout form on product pages."
+msgstr ""
+
+#: includes/class-cod-express-admin.php:82
+msgid "Button Text"
+msgstr ""
+
+#: includes/class-cod-express-admin.php:88
+msgid "Text displayed on the express checkout button."
+msgstr ""
+
+#: includes/class-cod-express-admin.php:89
+msgid "Express Checkout"
+msgstr ""
+
+#: includes/class-cod-express-admin.php:95
+msgid "Color Scheme"
+msgstr ""
+
+#: includes/class-cod-express-admin.php:101
+msgid "Choose the form color scheme."
+msgstr ""
+
+#: includes/class-cod-express-admin.php:103
+msgid "Auto (inherit from theme)"
+msgstr ""
+
+#: includes/class-cod-express-admin.php:104
+msgid "Always Light"
+msgstr ""
+
+#: includes/class-cod-express-admin.php:105
+msgid "Always Dark"
+msgstr ""
+
+#: includes/class-cod-express-admin.php:112
+msgid "Button Color"
+msgstr ""
+
+#: includes/class-cod-express-admin.php:117
+msgid "Choose button color styling."
+msgstr ""
+
+#: includes/class-cod-express-admin.php:123
+msgid "Hide Add to Cart Button"
+msgstr ""
+
+#: includes/class-cod-express-admin.php:128
+msgid "Hide the default WooCommerce \"Add to Cart\" button when express checkout is shown."
+msgstr ""
+
+#: includes/class-cod-express-admin.php:134
+msgid "Checkout Fields"
+msgstr ""
+
+#: includes/class-cod-express-admin.php:142
+msgid "Configure Fields"
+msgstr ""
+
+#: includes/class-cod-express-admin.php:298
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/class-cod-express-admin.php:305
+msgid "Notice:"
+msgstr ""
+
+#: includes/class-cod-express-admin.php:306
+msgid "Cash on Delivery payment method is not enabled. The express checkout form will not appear until COD is activated."
+msgstr ""
+
+#: includes/class-cod-express-admin.php:308
+msgid "Enable COD"
+msgstr ""
+
+#: includes/class-cod-express-admin.php:323
+msgid "Configure the general settings for the express checkout form."
+msgstr ""
+
+#: includes/class-cod-express-admin.php:330
+msgid "Configure which fields to show in the express checkout form. Drag to reorder."
+msgstr ""
+
+#: includes/class-cod-express-admin.php:423
+msgid "Use theme default button style"
+msgstr ""
+
+#: includes/class-cod-express-admin.php:432
+msgid "Use custom color:"
+msgstr ""
+
+#: includes/class-cod-express-admin.php:442
+msgid "Choose whether to inherit button styles from your theme or use a custom color."
+msgstr ""
+
+#: includes/class-cod-express-admin.php:483
+msgid "Required"
+msgstr ""
+
+#: includes/class-cod-express-admin.php:488
+msgid "Label:"
+msgstr ""
+
+#: includes/class-cod-express-admin.php:499
+msgid "Drag fields to reorder. Check to enable, configure required status and custom labels."
+msgstr ""
+
+#: includes/class-cod-express-admin.php:269
+msgid "Drag to reorder fields"
+msgstr ""
+
+#: includes/class-cod-express-ajax.php:48
+#: includes/class-cod-express-ajax.php:56
+msgid "Security check failed."
+msgstr ""
+
+#: includes/class-cod-express-ajax.php:55
+msgid "Security check failed. Please refresh the page and try again."
+msgstr ""
+
+#: includes/class-cod-express-ajax.php:64
+msgid "Too many requests. Please wait a moment and try again."
+msgstr ""
+
+#: includes/class-cod-express-ajax.php:75
+msgid "Product not found."
+msgstr ""
+
+#: includes/class-cod-express-ajax.php:88
+msgid "Please select a product variation (e.g., size, color)."
+msgstr ""
+
+#: includes/class-cod-express-ajax.php:95
+msgid "Invalid product variation selected."
+msgstr ""
+
+#: includes/class-cod-express-ajax.php:101
+msgid "Invalid product variation."
+msgstr ""
+
+#: includes/class-cod-express-ajax.php:117
+msgid "This product is not available for purchase."
+msgstr ""
+
+#: includes/class-cod-express-ajax.php:121
+msgid "This product is currently out of stock."
+msgstr ""
+
+#: includes/class-cod-express-ajax.php:131
+msgid "Only %d items available in stock."
+msgstr ""
+
+#: includes/class-cod-express-ajax.php:306
+msgid "Invalid product."
+msgstr ""
+
+#: includes/class-cod-express-ajax.php:317
+msgid "%s is required."
+msgstr ""
+
+#: includes/class-cod-express-ajax.php:327
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: includes/class-cod-express-ajax.php:332
+msgid "Please enter a valid phone number."
+msgstr ""
+
+#: includes/class-cod-express-order.php:104
+msgid "Failed to add product to order."
+msgstr ""
+
+#: includes/class-cod-express-order.php:163
+msgid "Cash on Delivery"
+msgstr ""
+
+#: includes/class-cod-express-order.php:196
+msgid "Order placed via COD Express Checkout."
+msgstr ""
+
+#: includes/class-cod-express-frontend.php:172
+msgid "Processing..."
+msgstr ""
+
+#: includes/class-cod-express-frontend.php:173
+msgid "An error occurred. Please try again."
+msgstr ""
+
+#: includes/class-cod-express-frontend.php:174
+msgid "This field is required."
+msgstr ""
+
+#: includes/class-cod-express-frontend.php:175
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: includes/class-cod-express-frontend.php:176
+msgid "Please enter a valid phone number."
+msgstr ""
+
+#: includes/class-cod-express-frontend.php:177
+msgid "View Order"
+msgstr ""
+
+#: includes/class-cod-express-frontend.php:179
+msgid "Order #%s"
+msgstr ""
+
+#: includes/class-cod-express-frontend.php:316
+msgid "(required)"
+msgstr ""
+
+#: includes/class-cod-express-frontend.php:360
+msgid "Quantity"
+msgstr ""
+
+#: templates/express-checkout-form.php:77
+msgid "Express Checkout Form"
+msgstr ""
